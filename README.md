@@ -1,36 +1,66 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🚀 Team كُن - منصة المشاريع الاحترافية
 
-## Getting Started
+## ⚠️ مهم - نظام الفروع
+main (محمي - لا تعدل عليه مباشرة)
+└── develop (فرع التطوير - اسحب منه واشتغل)
+└── feature/... (فروع الميزات)
 
-First, run the development server:
+text
+
+**ممنوع منعاً باتاً التعديل المباشر على `main`**  
+كل التعديلات تكون عبر Pull Request من `develop` أو `feature/*`
+
+
+
+## 🛠️ تشغيل المشروع
 
 ```bash
+# 1. نسخ المشروع
+git clone https://github.com/farahaosama506-commits/kun-next.git
+
+# 2. الدخول للمجلد
+cd kun-next
+
+# 3. تثبيت المكتبات
+npm install
+
+# 4. التشغيل
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+يفتح على: http://localhost:3000
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+📋 المهام - المرحلة الأولى: الصفحات
+المطلوب إنشاء الصفحات التالية:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+الصفحة	المسار	الأولوية
+🏠 الرئيسية	/	✅ مكتملة
+📁 المشاريع	/projects	🔴 عاجل
+⚙️ الخدمات	/services	🔴 عاجل
+👥 من نحن	/about	🟡 مهم
+📞 تواصل	/contact	🟡 مهم
+كل صفحة يتم العمل عليها في فرع منفصل من develop
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+📂 طريقة العمل
+bash
+# 1. حدث نسختك
+git checkout develop
+git pull origin develop
 
-## Learn More
+# 2. أنشئ فرع للميزة
+git checkout -b feature/projects-page
 
-To learn more about Next.js, take a look at the following resources:
+# 3. اشتغل وأضف تغييراتك
+git add .
+git commit -m "إضافة صفحة المشاريع"
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+# 4. ارفع الفرع
+git push origin feature/projects-page
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+# 5. على GitHub: اعمل Pull Request إلى develop
+🧱 التقنيات
+Next.js 14
 
-## Deploy on Vercel
+TypeScript
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Tailwind CSS
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Framer Motion
