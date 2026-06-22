@@ -92,6 +92,7 @@ const Navbar: React.FC = () => {
           {/* Action Buttons */}
           <div className="hidden lg:flex items-center gap-3">
             <motion.button 
+              
               className="flex items-center gap-2 px-4 py-2.5 border-2 border-slate-200 text-slate-700 rounded-2xl text-sm font-medium hover:border-primary-300 hover:text-primary-600 transition-all duration-300"
               whileHover={{ scale: 1.05, borderColor: '#5eead4' }}
               whileTap={{ scale: 0.95 }}

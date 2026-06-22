@@ -12,7 +12,7 @@ export const navLinks = [
   { name: 'الرئيسية', href: '/' },
   { name: 'المشاريع', href: '/projects' },
   { name: 'الخدمات', href: '/services' },
-  { name: 'من نحن', href: '/about' },
+  { name: 'من نحن', href: '/team' },
   { name: 'تواصل', href: '/contact' },
 ];
 
